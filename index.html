@@ -10,12 +10,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=motion4">
+<script src="app.js?v=motion4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="header">
+<header class="header"><div id="readline" aria-hidden="true"></div>
   <div class="nav-shell">
     <a href="#home" class="brand" aria-label="Shyam home"><span class="brand-mark">&gt;_</span><span>Shyam</span></a>
     <nav id="nav" aria-label="Main navigation">
@@ -31,8 +31,8 @@
 <main id="main">
   <section id="home" class="hero shell">
     <div class="hero-main">
-      <div class="labels"><b>✦ IIT Madras BS</b><b>B.Tech · CSE (Data Science)</b></div>
-      <h1>SHYAM<span>.</span></h1>
+      <div class="schools"><a href="https://study.iitm.ac.in/ds/"><img src="assets/iitm.png" alt=""><span>IIT Madras<small>BS · Data Science</small></span></a><a href="https://saitm.ac.in/"><img src="assets/saitm.png" alt=""><span>SAITM<small>B.Tech · CSE</small></span></a></div>
+      <h1 aria-label="Shyam"><span class="word" aria-label="Shyam"><i aria-hidden="true" style="--i:0">S</i><i aria-hidden="true" style="--i:1">H</i><i aria-hidden="true" style="--i:2">Y</i><i aria-hidden="true" style="--i:3">A</i><i aria-hidden="true" style="--i:4">M</i><i aria-hidden="true" style="--i:5">.</i></span></h1>
       <p class="hero-role"><span id="role">Aspiring Data Scientist</span><span aria-hidden="true">_</span></p>
       <p class="hero-description">I'm a Computer Science student from Begusarai, now studying in Gurgaon. I’m exploring AI and machine learning through Python, statistics and a study app I built for my own exam prep.</p>
       <div class="hero-buttons"><a class="button primary" href="#work">View project</a><a class="button secondary" href="#contact">Get in touch</a></div>
