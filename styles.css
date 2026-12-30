@@ -51,7 +51,7 @@ body{overflow-x:clip}html{scrollbar-color:#ffcd12 #171717}.header{background:var
 /* Phone portrait and About spacing only */
 @media (max-width:600px){
   .hero h1{font-size:clamp(3rem,16.5vw,5.25rem);line-height:1.04;margin:20px 0 12px}
-  .hero .photo,.hero .photo:hover{width:82%;max-width:320px;margin:0 auto;padding:8px;transform:none;animation:none;border-radius:18px;box-shadow:4px 5px 0 #101010,inset 1px 2px 2px #fff9}
+  .hero .photo,.hero .photo:hover{width:82%;max-width:320px;margin:0 auto;padding:8px;transform:rotate(-2deg);border-radius:18px;box-shadow:4px 5px 0 #101010,inset 1px 2px 2px #fff9}
   .hero .photo img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;filter:brightness(1.2) contrast(1.03);border:1px solid #161616;border-radius:11px}
   .hero .photo:after{inset:8px;border-radius:11px;box-shadow:inset 5px 7px 13px #0009,inset -1px -2px 3px #fff5;pointer-events:none}
   .hero .photo figcaption,.hero .photo:hover figcaption{right:12px;bottom:-10px;transform:none;padding:5px 13px;font-size:.95rem}
@@ -64,3 +64,36 @@ body{overflow-x:clip}html{scrollbar-color:#ffcd12 #171717}.header{background:var
   [data-theme=dark] #about .principle-card{background:#292b32}
   #about + #education{padding-top:32px}
 }
+
+@media(max-width:600px){
+  .hero .photo,.hero .photo:hover{
+    isolation:isolate;background:linear-gradient(135deg,#fff4a8,#ffcc0e 35%,#e8a400);
+    box-shadow:6px 8px 0 #101010,inset 2px 2px 1px #fff9,inset -2px -3px 1px #95550088;
+    transform:perspective(850px) rotateY(-6deg) rotateZ(-2deg);
+  }
+  .hero .photo img{border:2px solid #121212;filter:brightness(1.19) contrast(1.08)}
+  .hero .photo::after{
+    inset:8px;background:linear-gradient(115deg,transparent 34%,#ffffff20 47%,#ffffff09 53%,transparent 64%) 100% 0/330% 100% no-repeat;
+    box-shadow:inset 7px 10px 19px #000d,inset -2px -2px 2px #fff4,inset 0 0 0 2px #111;
+  }
+  .hero .photo::before{
+    content:"";display:block;position:absolute;inset:-15px auto auto -15px;width:51px;height:51px;
+    clip-path:polygon(50% 0,59% 34%,85% 14%,68% 41%,100% 50%,68% 59%,85% 86%,59% 66%,50% 100%,41% 66%,15% 86%,32% 59%,0 50%,32% 41%,15% 14%,41% 34%);
+    background:#ffce12;border:none;border-radius:0;z-index:2;pointer-events:none
+  }
+  .hero .photo figcaption,.hero .photo:hover figcaption{transform:rotate(5deg);border:2px solid #ffce12;color:#fff;box-shadow:3px 3px #111}
+  .hero .photo:active img{filter:brightness(1.36) contrast(1.04)}
+}
+@media(max-width:600px) and (prefers-reduced-motion:no-preference){
+  .hero .photo,.hero .photo:hover{animation:portraitFloat 6s ease-in-out infinite}
+  .hero .photo::after{animation:glassPass 6s ease-in-out infinite}
+  .hero .photo::before{animation:sparkTurn 6s ease-in-out infinite}
+  .hero .photo figcaption{animation:tagFloat 3s ease-in-out infinite}
+}
+@keyframes portraitFloat{
+  0%,100%{transform:perspective(850px) translateY(0) rotateX(3deg) rotateY(-6deg) rotateZ(-2deg)}
+  50%{transform:perspective(850px) translateY(-11px) rotateX(-3deg) rotateY(6deg) rotateZ(1.5deg)}
+}
+@keyframes glassPass{0%,12%{background-position:100% 0}55%,100%{background-position:0 0}}
+@keyframes sparkTurn{0%,100%{transform:rotate(-12deg) scale(.88)}50%{transform:rotate(45deg) scale(1.08)}}
+@keyframes tagFloat{0%,100%{translate:0 0}50%{translate:0 4px}}
