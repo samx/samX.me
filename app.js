@@ -66,9 +66,9 @@ addEventListener('scroll',progress,{passive:true});progress();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
  const role=document.querySelector('#role'),list=[role.textContent,'AI & ML Enthusiast','Building SamXStudy','Exploring AI Agents'];
  let idx=0,n=0,erase=false;
- function type(){if(document.hidden){setTimeout(type,500);return}n+=erase?-1:1;role.textContent=list[idx].slice(0,n);let delay=erase?28:64;if(n===list[idx].length){erase=true;delay=2250}else if(!n){erase=false;idx=(idx+1)%list.length;delay=140}setTimeout(type,delay)}
+ function type(){if(document.hidden){setTimeout(type,500);return}n+=erase?-1:1;role.textContent=list[idx].slice(0,n);let delay=erase?28:64;if(n===list[idx].length){erase=true;delay=2900}else if(!n){erase=false;idx=(idx+1)%list.length;delay=140}setTimeout(type,delay)}
  type();
  const photo=document.querySelector('.photo');
  photo.onpointermove=e=>{if(e.pointerType!=='mouse')return;const b=photo.getBoundingClientRect();photo.style.setProperty('--ry',((e.clientX-b.left)/b.width-.5)*16+'deg');photo.style.setProperty('--rx',(.5-(e.clientY-b.top)/b.height)*13+'deg')};
- if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{let i=0;for(const e of entries)if(e.isIntersecting){e.target.animate([{opacity:0,translate:'0 36px',scale:'.96'},{opacity:1,translate:'0 0',scale:'1'}],{delay:i++*95,duration:620,easing:'cubic-bezier(.18,.8,.24,1)',fill:'backwards'});observer.unobserve(e.target)}},{rootMargin:'0px 0px -4% 0px'});document.querySelectorAll('.section-heading,article,.contact-card,.principle-card').forEach(el=>observer.observe(el))}
+ if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{let i=0;for(const e of entries)if(e.isIntersecting){e.target.animate([{opacity:0,translate:'0 36px',scale:'.96'},{opacity:1,translate:'0 0',scale:'1'}],{delay:Math.min(i++,3)*85,duration:510,easing:'cubic-bezier(.18,.8,.24,1)',fill:'backwards'});observer.unobserve(e.target)}},{rootMargin:'0px 0px -4% 0px'});document.querySelectorAll('.section-heading,article,.contact-card,.principle-card').forEach(el=>observer.observe(el))}
 }
