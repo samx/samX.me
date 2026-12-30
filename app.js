@@ -41,11 +41,6 @@
   $("#close-dialog").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => dialogTrigger?.focus());
-  const copyStatus = $("#copy-status");
-  $("#copy-email").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText("technicalshyam68@gmail.com"); copyStatus.textContent = "Email copied."; }
-    catch { copyStatus.textContent = "technicalshyam68@gmail.com"; }
-  });
   const navLinks = [...nav.querySelectorAll("a")];
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries) => {
