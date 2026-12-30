@@ -47,3 +47,20 @@ body{overflow-x:clip}html{scrollbar-color:#ffcd12 #171717}.header{background:var
 [data-theme=dark] :is(#about,#skills,#journey) .section-kicker{background:var(--yellow);color:#111}
 [data-theme=dark] .hero h1 span.word{color:var(--text)}[data-theme=dark] .photo{box-shadow:8px 10px #000,inset 2px 2px #fff6}[data-theme=dark] .brand-mark{color:var(--yellow)}[data-theme=dark] .browser-bar{background:#292a30;color:white}[data-theme=dark] .address{background:#41434d}[data-theme=dark] .expand-btn{color:white}[data-theme=dark] .contact-social a{border-color:white}
 @media(max-width:820px){.hero h1{font-size:min(21vw,7rem)}.photo{padding:10px}.photo:after{inset:10px}.project-card{min-width:0}.project-body{overflow-wrap:anywhere}}
+
+/* Phone portrait and About spacing only */
+@media (max-width:600px){
+  .hero h1{font-size:clamp(3rem,16.5vw,5.25rem);line-height:1.04;margin:20px 0 12px}
+  .hero .photo,.hero .photo:hover{width:82%;max-width:320px;margin:0 auto;padding:8px;transform:none;animation:none;border-radius:18px;box-shadow:4px 5px 0 #101010,inset 1px 2px 2px #fff9}
+  .hero .photo img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;filter:brightness(1.2) contrast(1.03);border:1px solid #161616;border-radius:11px}
+  .hero .photo:after{inset:8px;border-radius:11px;box-shadow:inset 5px 7px 13px #0009,inset -1px -2px 3px #fff5;pointer-events:none}
+  .hero .photo figcaption,.hero .photo:hover figcaption{right:12px;bottom:-10px;transform:none;padding:5px 13px;font-size:.95rem}
+  #about{padding-block:32px}
+  #about .section-heading{margin-bottom:16px}
+  #about .about-grid{gap:16px}
+  #about .about-copy{padding-top:0}
+  #about .about-copy p:last-child{margin-bottom:0}
+  #about .principle-card{box-shadow:3px 3px 0 #171717}
+  [data-theme=dark] #about .principle-card{background:#292b32}
+  #about + #education{padding-top:32px}
+}
