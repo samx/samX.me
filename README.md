@@ -4,12 +4,18 @@
 
 I study Computer Science at SAITM and Data Science at IIT Madras. This site brings together the tools I build for my own learning and the questions I’m exploring about reliable AI agents.
 
+![samX.me desktop preview](docs/preview.webp)
+
 ## Featured projects
 
 | Project | What you can try |
 | --- | --- |
 | [SamXStudy](https://samxstudy.vercel.app/) | Organise syllabus topics, look up past papers and plan study sessions. [Source](https://github.com/samx/samXstudy) |
 | [samXtype](https://samxtype.vercel.app/) | Practise key transitions, follow guided lessons and test your speed. [Try the portfolio drill](https://samx-me.vercel.app/#samxtype) |
+| [samX Papers](https://samxstudy.vercel.app/#pyq) | Practise past questions. [Source](https://github.com/samx/samX-Papers) |
+| [samXnotes](https://samxstudy.vercel.app/notes/) | Browse subject notes inside Study. |
+| [samXgit](https://github.com/samx/samXgit#quick-start) | Preview and publish changes locally. |
+| [samXlabs](https://samxlabs.vercel.app/) | Try demos and explore public commits. |
 
 ## Local development
 
